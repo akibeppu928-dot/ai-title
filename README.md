@@ -25,5 +25,5 @@ Next.js / Tailwind CSS / LocalStorage / Claude API(公式SDK `@anthropic-ai/sdk`
 
 公開デモ: https://ai-title-delta.vercel.app
 
-## 確認していないこと
-- スマホ実機
+## 確認したこと
+公開版はスマホ実機でも確認しました(本人確認)。
