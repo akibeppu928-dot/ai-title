@@ -23,6 +23,7 @@ Next.js / Tailwind CSS / LocalStorage / Claude API(公式SDK `@anthropic-ai/sdk`
     npm run dev
     node --test lib/titles.test.ts
 
+公開デモ: https://ai-title-delta.vercel.app
+
 ## 確認していないこと
-- 実際のClaude APIでの応答(偽のサーバーでの確認のみ)
 - スマホ実機
