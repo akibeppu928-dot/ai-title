@@ -132,6 +132,9 @@ export default function Page() {
       {result && (
         <section aria-label="作成結果">
           <h2 className="mb-2 font-bold">タイトル案(押すとコピー)</h2>
+          {result.tone === "数字を入れる" && (
+            <p className="mb-2 text-sm text-slate-600"><span className="inline-block">数字が入った案を使うときは、</span><span className="inline-block">記事の中身もその数に</span><span className="inline-block">合わせてください。</span></p>
+          )}
           <Titles titles={result.titles} onCopy={copy} />
         </section>
       )}
